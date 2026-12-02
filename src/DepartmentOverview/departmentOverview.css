@@ -1,0 +1,35 @@
+.table-div-container {
+  margin-left: 180px;
+  margin-bottom: 150px;
+  margin-top: 150px;
+  height: 300px;
+  width: 900px;
+}
+
+.table-div-container h2 {
+  font-weight: bold;
+  color: gray;
+}
+
+.table-container {
+  width: 100%;
+   table-layout: fixed; 
+   height: 100%;
+   text-align: left;
+   border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+  border-collapse: collapse;
+}
+
+.table-container th {
+  font-weight: bold;
+  color: black;
+  border-bottom: 1px solid #ddd;
+  padding: 30px 20px;
+}
+
+.table-container td {
+  font-weight: 600;
+  border-bottom: 1px solid #eee;
+  padding: 20px 20px;
+}

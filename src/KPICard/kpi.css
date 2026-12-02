@@ -1,0 +1,32 @@
+.kpi-container {
+  margin-left: 200px;
+  display: flex;
+  justify-content: space-between;
+  padding-left: 40px;
+  padding-right: 40px;
+  margin-top: 40px;
+  color: rgb(16, 5, 66);
+  font-size: bold;
+}
+
+.kpi-card {
+  display: flex;
+  height: 100px;
+  padding: 20px;
+  border-radius: 10px;;
+}
+
+.kpi-card h2 {
+  font-weight: bold;
+  text-align: left;
+}
+
+.kpi-card p {
+  font-weight: 600;
+  text-align: left; 
+}
+
+.kpi-card svg {
+  font-weight: bold;
+  font-size: 30px;
+}

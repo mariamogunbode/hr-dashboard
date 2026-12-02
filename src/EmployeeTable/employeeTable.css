@@ -1,0 +1,23 @@
+.leave-table {
+  margin-left: 200px;
+  width: 800px;
+  margin-top: 50px;
+   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+   padding: 10px 10px 20px 10px;;
+}
+
+.status-filter {
+  width: 100%;
+}
+
+.leave-table table {
+  width: 100%;
+}
+
+.leave-table th, 
+.leave-table td {
+   border-bottom: 1px solid #ddd;
+   padding-bottom: 10px;
+}
+
+ 
