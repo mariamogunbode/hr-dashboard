@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import "./login.css"
 
 
@@ -9,9 +10,13 @@ export function Login() {
   const [showPassword, setShowPassword] = useState("");
   const [loading, setLoading] = useState(false);
   const [passwordError, setPasswordError] = useState("");
+  const [loginError, setLoginError] = useState("");
 
-  const handleSubmit = (e) => {
+  const navigate = useNavigate();
+
+  const handleSubmit = async (e) => {
     e.preventDefault();
+    setLoginError("");
 
     if(!validEmail()) {
       setEmailError("Please enter a valid address");
@@ -26,7 +31,38 @@ export function Login() {
     }
 
     setPasswordError("");
+
+    try {
     setLoading(true);
+
+    const response = await
+    fetch("http://localhost:5000/api/auth/login", {
+      method: "POST",
+      headers: {
+        "content-Type": "application/json"
+      },
+      body: JSON.stringify({
+        email: emailAddress,
+        password: password
+      })
+    });
+
+    const data = await response.json();
+
+    if (!response.ok) {
+      throw new Error(data.message || "Login failed");
+    }
+
+    localStorage.setItem("token", data.token);
+    navigate("/dashboard");
+
+    } catch (error) {
+      setLoginError(error.message);
+
+    } finally {
+      setLoading(false);
+    }
+
   }
   
   const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
@@ -37,7 +73,18 @@ export function Login() {
 
   return(
     <div className="login-container">
-      <div className="branding-container"></div>
+      <div className="branding-container">
+        <div className="brand-floating-shapes">
+            <span className=" brand-shape brand-shape-one"></span>
+            <span className="brand-shape brand-shape-two"></span>
+            <span className="brand-shape brand-shape-three"></span>
+          </div>
+        <div className="brand-content">
+        <h1>Technify</h1>
+        <h2>Simplify the way you manage your people</h2>
+        <p>A smarter way to organize your workforce,manage operations and keep your team connected.</p>
+        </div>
+      </div>
       <div className="login-input-container">
         <div className="welcome-container">
          <h1>Get Started</h1>
@@ -45,37 +92,53 @@ export function Login() {
           <h2>Where your tech willingness for solution makes you qualify to be part of us</h2>
         </div>
         <div className="input-container">
-          <h1>Sign in</h1>
+          <div className="floating-shapes">
+            <span className=" shape shape-one"></span>
+            <span className="shape shape-two"></span>
+            <span className="shape shape-three"></span>
+          </div>
+          <h3>Sign in</h3>
 
           <form onSubmit={handleSubmit} noValidate>
+            <div className="label-input">
             <label>Email Address</label>
              <input 
               value={emailAddress}
               onChange={(e) => {setEmailAddress(e.target.value)
                 setEmailError("");
+                setLoginError("");
               }}
               placeholder="Enter your email"
               type="email"/>
 
               {emailError && <p>{emailError}</p>}
+              </div>
           
+       
+          <div className="label-input">
             <label>Password</label>
-            <div>
+            <div className="password-field">
              <input 
               value={password}
               onChange={(e) => {setPassword(e.target.value);
-            setPasswordError(""); }}
+            setPasswordError("");
+            setLoginError(""); }}
               placeholder="Enter your password"
               type={showPassword? "text" : "password"}/>
-
+              
               <button
+              className="password-toggle"
               type="button"
               onClick={() => setShowPassword(!showPassword)}>
                 {showPassword? "Hide" : "Show"}
               </button>
               {passwordError && <p>{passwordError}</p>}
+              {loginError && <p>{loginError}</p>}
             </div>
-          <button type="submit"
+           </div>
+          <button 
+          className="login-button"
+          type="submit"
           disabled={loading}>
             {loading? "Loggin in..." : "Login"}
             </button>

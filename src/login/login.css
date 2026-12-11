@@ -1,0 +1,213 @@
+@keyframes fadeIn {
+  from {
+    oapcity: 0;
+    transform: translateY(20px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.login-container {
+  display: flex;
+  min-height: 100vh;
+}
+
+.branding-container {
+  flex: 3;
+  background-color: #172554;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  position: relative;
+  overflow: hidden;
+}
+
+.brand-floating-shapes {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 0;
+}
+
+.brand-shape {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.12);
+  animation: brandFloat 10s ease-in-out infinite;
+}
+
+.brand-shape-one {
+  width: 180px;
+  height: 180px;
+  top: 10%;
+  left: 10%;
+  animation-duration: 12s;
+}
+
+.brand-shape-two {
+  width: 100px;
+  height: 100px;
+  bottom: 15%;
+  right: 10%;
+  animation-duration: 9s;
+}
+
+.brand-shape-three {
+  width: 60px;
+  height: 60px;
+  top: 55%;
+  left: 65%;
+  animation-duration: 15s;
+}
+
+@keyframes brandFloat {
+  0% {
+    transform: translate(0, 0);
+  }
+
+  50% {
+    transform: translate(25px, -30px);
+  }
+
+  100% {
+    transform: translate(0, 0);
+  }
+}
+
+.brand-content {
+  max-width: 500px;
+  padding: 30px;
+  animation: fadeIn 1s ease-out;
+  position: relative;
+  z-index: 1;
+}
+
+.brand-content h2 {
+  line-height: 1.3;
+}
+
+.login-input-container {
+  flex: 2;
+  animation: fadeIn 1s ease-out 0.4s both;
+   display: flex;
+   flex-direction: column;
+   justify-content: center;
+   align-items: center;
+}
+
+.welcome-container {
+ color: #010924;
+}
+
+.welcome-container h1 {
+  font-weight: 400;
+  font-size: 25px;
+}
+
+.welcome-container h2 {
+  font-weight: 500;
+  font-size: 20px;
+  padding: 0 10px;
+}
+
+.floating-shapes {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.shape {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(99, 102, 241, 0.15);
+}
+
+.shape-one {
+  width: 150px;
+  height: 150px;
+  top: 10%;
+  right: 5%;
+}
+
+.shape-two {
+  width: 100px;
+  height: 100px;
+  bottom: 15%;
+  left: 5%;
+}
+
+.shape-three {
+  width: 60px;
+  height: 60px;
+  top: 50%;
+  right: 35%;
+}
+
+.input-container {
+  margin-top: 50px;
+  width: 300px;
+   padding: 20px;
+   background-color: #010924;
+   border: 1px solid rgb(114, 114, 199);
+   border-radius: 10px;
+   padding-top: -50px;
+   position: relative;
+}
+
+.input-container h3 {
+  font-weight: 500;
+  margin-top: 0;
+}
+
+.label-input {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.label-input input {
+  width: 100%;
+  padding: 10px;
+  box-sizing: border-box;
+   border: none;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.password-field {
+  position: relative;
+  width: 100%;
+}
+
+.password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  cursor: pointer;
+}
+
+.login-button {
+  transition: transform 0.3s ease, 
+  background-color 0.3s ease;
+  cursor: pointer;
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+.login-button:hover {
+  transform: translateY(-3px);
+}
+

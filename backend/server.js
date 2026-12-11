@@ -2,6 +2,7 @@ const express = require("express");
 const dotenv = require("dotenv");
 const pool = require("./db");
 const authRoutes = require("./routes/authRoutes");
+const cors = require("cors");
 
 dotenv.config();
 
@@ -9,6 +10,9 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 app.use(express.json());
+app.use(cors({
+  origin: "http://localhost:5173"
+}));
 app.use("/api/auth", authRoutes);
 
 

@@ -1,7 +1,15 @@
+import { useNavigate } from "react-router-dom";
 import { Icon } from "@iconify/react";
 import "./sidebar.css"
 
 export function Sidebar() {
+
+  const navigate = useNavigate();
+
+  const handleLogout = () => {
+    localStorage.removeItem("token");
+      navigate("/login");
+  }
   return (
     <div  className="sidebar-container">
     <aside>
@@ -13,6 +21,10 @@ export function Sidebar() {
         <button>Department</button>
         <button>Payroll</button>
         <button>Settings</button>
+        <button
+        onClick={handleLogout}>
+          Log Out
+          </button>
       </nav>
     </aside>
     </div>

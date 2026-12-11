@@ -6,6 +6,7 @@ import { KPICard } from "./KPICard/kpi";
 import { EmployeeTable } from "./EmployeeTable/employeeTable";
 import { EmployeeChart } from "./EmployeeChart/employeeChart";
 import { DepartmentOverview } from "./DepartmentOverview/departmentOverview";
+import { ProtectedRoute } from "./ProtectedRoute"
 import './App.css'
 
 function App() {
@@ -22,7 +23,8 @@ function App() {
   <Route
     path="/dashboard"
     element={
-    <>
+      <ProtectedRoute>
+    <div className="dashboard-container">
   <Sidebar />
   
   <main className="main-content">
@@ -32,7 +34,8 @@ function App() {
   <EmployeeChart />
   <DepartmentOverview />
   </main>
-  </>
+  </div>
+  </ProtectedRoute>
   }
   />
   </Routes>
