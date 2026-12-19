@@ -1,4 +1,5 @@
 import { Routes, Route, Navigate } from "react-router-dom";
+import { useState } from "react";
 import { Login } from "./login/login";
 import { Sidebar } from "./Sidebar/sidebar";
 import { Header } from "./Header/header";
@@ -10,6 +11,7 @@ import { ProtectedRoute } from "./ProtectedRoute"
 import './App.css'
 
 function App() {
+  const  [isSidebarOpen, setIsSidebarOpen] = useState(false);
  return (
   <Routes>
  
@@ -25,10 +27,13 @@ function App() {
     element={
       <ProtectedRoute>
     <div className="dashboard-container">
-  <Sidebar />
+  <Sidebar 
+  isOpen={isSidebarOpen}
+  onClose={() => setIsSidebarOpen(false)}/>
   
   <main className="main-content">
-  <Header />
+  <Header 
+  onMenuClick={() => setIsSidebarOpen(!isSidebarOpen)}/>
   <KPICard />
   <EmployeeTable />
   <EmployeeChart />

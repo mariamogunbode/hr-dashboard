@@ -1,10 +1,17 @@
 import { Icon } from "@iconify/react";
 import "./header.css"
 
-export function Header() {
+export function Header({onMenuClick}) {
   return (
     <>
     <header className="header">
+      <button 
+      className="menu-toggle" 
+      onClick={onMenuClick}
+      aria-label="Open sidebar">
+        <Icon icon="mdi:menu" />
+      </button>
+
       <div className="welcome-admin">
       <h2>Welcome back,</h2>
       <h2>Admin</h2>

@@ -6,13 +6,15 @@
   margin-top: 40px;
   color: rgb(16, 5, 66);
   font-size: bold;
+  margin-right: 30px;
+ 
 }
 
 .kpi-card {
   display: flex;
   height: 100px;
   padding: 20px;
-  border-radius: 10px;;
+  border-radius: 10px;
 }
 
 .kpi-card h2 {
@@ -28,4 +30,46 @@
 .kpi-card svg {
   font-weight: bold;
   font-size: 30px;
+}
+
+@media (max-width: 1260px) {
+  .kpi-container {
+    width: 90%;
+  }
+}
+
+@media (max-width: 950px) {
+  .kpi-container {
+    width: 90%;
+   
+  }
+
+  .kpi-card {
+ padding: 10px;
+  }
+}
+
+@media (max-width: 650px) {
+ .kpi-card {
+  height: 80px;
+  padding: 7px;
+ }
+}
+
+@media (max-width: 600px) {
+  .kpi-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.kpi-card {
+  margin-bottom: 30px;
+  width: 300px;
+}
+
+.kpi-card svg {
+  margin-left: 120px;
+}
 }

@@ -29,3 +29,27 @@
 .dashboard {
   background-color: white !important;
 }
+
+@media (max-width: 860px) {
+  .sidebar-container {
+    position: fixed;
+    top: 0;
+    left: 0;
+    height: 100vh;
+    z-index: 1001;
+    overflow-y: auto;
+    transform: translateX(-100%);
+    transition: tranform 0.3s ease;
+  }
+
+  .sidebar-container.open {
+    transform: translateX(0);
+  }
+
+  .sidebar-overlay {
+    position: fixed;
+    inset: 0;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1000;
+  }
+}

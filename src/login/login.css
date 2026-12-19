@@ -189,7 +189,7 @@
 .password-toggle {
   position: absolute;
   right: 12px;
-  top: 50%;
+  top: 60%;
   transform: translateY(-50%);
   border: none;
   background: transparent;
@@ -211,3 +211,24 @@
   transform: translateY(-3px);
 }
 
+@media (max-width: 900px) {
+  .input-container {
+    padding: 15px;
+  }
+
+}
+
+@media (max-width: 850px) {
+ .login-container {
+  display: flex;
+  flex-direction: column;
+ } 
+
+ .branding-container {
+  
+ }
+
+ .login-input-container {
+  flex: 1;
+ }
+}

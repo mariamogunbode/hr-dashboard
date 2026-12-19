@@ -32,6 +32,11 @@ export function EmployeeChart() {
     ],
   };
 
+  const chartOptions = {
+    responsive: true,
+    maintainAspectRatio: false
+  };
+
   const employeeStatusData = {
     labels: ["Available", "On Leave", "Pending Leave"],
     datasets: [
@@ -51,14 +56,16 @@ export function EmployeeChart() {
       <div>
       <h3>Gender Distribution</h3>
       <div className="doughnut-container">
-      <Doughnut data={genderData} />
+      <Doughnut data={genderData} 
+      options={chartOptions}/>
       </div>
       </div>
 
       <div>
         <h3>Employee Status</h3>
         <div className="bar-container">
-          <Bar data={employeeStatusData} />
+          <Bar data={employeeStatusData} 
+          options={chartOptions}/>
         </div>
       </div>
       </div>

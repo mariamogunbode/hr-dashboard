@@ -2,7 +2,7 @@ import { useNavigate } from "react-router-dom";
 import { Icon } from "@iconify/react";
 import "./sidebar.css"
 
-export function Sidebar() {
+export function Sidebar({ isOpen, onClose}) {
 
   const navigate = useNavigate();
 
@@ -11,7 +11,12 @@ export function Sidebar() {
       navigate("/login");
   }
   return (
-    <div  className="sidebar-container">
+    <>
+    {isOpen && (
+      <div className="sidebar-overlay"
+          onClick={onClose}></div>
+    )}
+      <div className={`sidebar-container ${isOpen ? "open" : ""}`}>
     <aside>
       <h2>HR DASHBOARD</h2>
 
@@ -28,5 +33,6 @@ export function Sidebar() {
       </nav>
     </aside>
     </div>
+    </>
   );
 }

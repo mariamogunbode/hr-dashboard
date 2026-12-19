@@ -7,6 +7,8 @@
   padding-left: 40px;
   padding-right: 40px;
   padding-top: 20px;
+  width: 100%;
+  box-sizing: border-box;
 }
 
 .search-icon-container {
@@ -44,4 +46,79 @@
   flex-direction: row;
   align-items: center;
   column-gap: 10px;
+}
+
+
+@media (max-width: 1260px) {
+ .header {
+  overflow: hidden;
+  
+}
+}
+
+@media (max-width: 1000px) {
+  .header {
+   padding-right: 20px;
+   padding-left: 20px;
+  }
+
+  .search {
+    width: 200px;
+  }
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  font-size: 25px;
+  color: #0d0144;
+}
+
+@media (max-width: 860px) {
+  .menu-toggle {
+    display: flex;
+    align-items: flex-start;
+    justify-content: flex-start;
+    border: none;
+    border-radius: 5px;
+    color: #111;
+    cursor: pointer;
+    font-size: 24px;
+    margin-left: -20px;
+  }
+}
+
+@media (max-width: 650px) {
+  .welcome-admin h2 {
+    font-size: 15px;
+  }
+
+  .notification-admin p {
+    font-size: 15px;
+  }
+}
+
+@media (max-width: 550px) {
+  .search-icon-container {
+    align-self: flex-end;
+  }
+
+  .search {
+    height: 25px;
+  }
+
+  .search-icon {
+    height: 30px;
+  }
+
+  .notification-admin p {
+    display: none;
+  }
+
+  .notification-admin svg {
+    margin-bottom: 10px;
+    font-size: 20px;
+  }
 }

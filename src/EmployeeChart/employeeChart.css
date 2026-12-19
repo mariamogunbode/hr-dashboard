@@ -1,22 +1,99 @@
 .charts-container {
   display: flex;
-  width: 100%;
+  width: 90%;
   height: 300px;
   margin-top: 50px;
+  margin-left: 40px;
 }
 
 .doughnut-container {
   width: 300px;
   height: 100%;
-  margin-right: 80px;
+  margin-right: 100px;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
- 
+}
+
+.doughnut-container canvas {
+  height: 100% !important;
+  width: 100% !important;
 }
 
 .bar-container {
   width: 500px;
+  position: relative;
   height: 100%;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.bar-container canvas {
+  height: 100% !important;
+  width: 100% !important;
+}
+
+@media (max-width: 1260px) {
+ .charts-container {
+  width: 70%;
+ } 
+
+ .doughnut-container {
+  width: 250px;
+ }
+
+ .bar-container {
+  width: 400px;
+ }
+
+}
+
+@media (max-width: 1000px) {
+ .charts-container {
+  width: 60%;
+  height: 250px;
+ }
+ 
+ .bar-container {
+  width: 300px;
+ }
+
+ .doughnut-container {
+  width: 200px;
+ }
+}
+
+@media (max-width: 900px) {
+ .doughnut-container {
+   margin-right: 60px;
+   height: 100%;
+ }
+ 
+ .charts-container {
+  height: 220px;
+ }
+
+ .bar-container {
+  height: 100%;
+ }
+}
+
+@media (max-width: 650px) {
+  .charts-container {
+    display: flex;
+    flex-direction: column;
+    height: auto;
+    align-items: center;
+    justify-content: center;
+    width: 80%;
+  }
+  .doughnut-container {
+    width: 100%;
+    height: 200px;
+    margin-bottom: 20px;
+  }
+  .bar-container {
+    width: 100%;
+    margin-top: 20px;
+    height: 300px;
+  }
 }
