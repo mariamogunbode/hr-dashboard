@@ -4,6 +4,9 @@ require("dotenv").config();
 const pool = new Pool({
   connectionString:
   process.env.DATABASE_URL,
+  ssl: {
+    rejectUnathorized: false
+  }
 });
 
 pool.on("connect", () => {
