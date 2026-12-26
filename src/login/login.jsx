@@ -36,7 +36,7 @@ export function Login() {
     setLoading(true);
 
     const response = await
-    fetch(`${import.meta.env.VITE_API_URL}/api/auth/login"`, {
+    fetch(`${import.meta.env.VITE_API_URL}/api/auth/login`, {
       method: "POST",
       headers: {
         "content-Type": "application/json"
