@@ -30,7 +30,7 @@ Use these credentials to access the administrator dashboard and explore the appl
 ![Technify Login Page](screenshots/login-page.png)
 
 ### Desktop Dashboard
-![Technify Desktop Dashboard](screenshots/desktop-dashboard.png)
+![Technify Desktop Dashboard](Screenshots/desktop-dashboard.png)
 
 ### Mobile Dashboard
 ![Technify Mobile Dashboard](screenshots/mobile-dashboard.png)
