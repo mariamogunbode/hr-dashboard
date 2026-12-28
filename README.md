@@ -27,13 +27,13 @@ Use these credentials to access the administrator dashboard and explore the appl
 ## Screenshots
 
 ### Login Page
-![Technify Login Page](screenshots/login-page.png)
+![Technify Login Page](Screenshots/login-page.png)
 
 ### Desktop Dashboard
 ![Technify Desktop Dashboard](Screenshots/desktop-dashboard.png)
 
 ### Mobile Dashboard
-![Technify Mobile Dashboard](screenshots/mobile-dashboard.png)
+![Technify Mobile Dashboard](Screenshots/mobile-dashboard.png)
 
 ---
 
