@@ -16,6 +16,14 @@ GitHub Repository: https://github.com/mariamogunbode/hr-dashboard
 
 ---
 
+Demo Login
+
+- Email: [Mariamadmin@gmail.com]
+- Password: [Mariamadministrative53421]
+
+Use these credentials to access the administrator dashboard and explore the application's features.
+
+---
 Screenshots
 
 Login Page
