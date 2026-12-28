@@ -24,15 +24,18 @@ Demo Login
 Use these credentials to access the administrator dashboard and explore the application's features.
 
 ---
-Screenshots
+## Screenshots
 
-Login Page
+### Login Page
+![Technify Login Page](screenshots/login-page.png)
 
-<!-- Add login page screenshot here -->Desktop Dashboard
+### Desktop Dashboard
+![Technify Desktop Dashboard](screenshots/desktop-dashboard.png)
 
-<!-- Add desktop dashboard screenshot here -->Mobile Dashboard
+### Mobile Dashboard
+![Technify Mobile Dashboard](screenshots/mobile-dashboard.png)
 
-<!-- Add mobile dashboard screenshot here -->---
+---
 
 Key Features
 
